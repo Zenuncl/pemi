@@ -1,0 +1,13 @@
+{
+  "username": "YOUR_PROVIDENT_USERNAME",
+  "password": "YOUR_PROVIDENT_PASSWORD",
+  "apiKeyPrefix": "PEMI",
+  "outputDir": "./output",
+  "server": {
+    "port": 3000,
+    "apiKeyPrefix": "PEMI",
+    "corsOrigins": ["*"],
+    "rateLimitWindowMs": 60000,
+    "rateLimitMaxRequests": 10
+  }
+}
